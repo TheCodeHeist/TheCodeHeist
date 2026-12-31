@@ -29,13 +29,23 @@ I am a student who builds software in my own time, mostly web applications, deve
 
 ## Technical Skills
 
+### More Specialized In
+
 | Area | Technologies |
 | --- | --- |
-| **Languages** | TypeScript, JavaScript, Python, Rust, C/C++, Dart, Bash |
-| **Frontend** | React, Next.js, Svelte, SvelteKit, Astro, Three.js, Tailwind CSS |
-| **Backend** | Node.js, Express |
-| **Databases** | PostgreSQL, MariaDB, MongoDB, Firebase |
-| **Tools and platforms** | Git, Linux, Figma, Postman, Vercel, Netlify |
+| **Languages** | TypeScript, JavaScript, Python, Rust |
+| **Frontend** | React, Next.js, Svelte, SvelteKit, Tailwind CSS |
+| **Backend and databases** | Node.js, PostgreSQL |
+| **Tools and platforms** | Git, Linux |
+
+### Familiar With / Used
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | C/C++, Dart, Bash |
+| **Frontend** | Astro, Three.js |
+| **Backend and databases** | Express, MariaDB, MongoDB, Firebase |
+| **Tools and platforms** | Figma, Postman, Vercel, Netlify |
 
 ## Collaboration
 
